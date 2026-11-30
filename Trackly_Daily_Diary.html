@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Diary - Trackly MERN Training</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:"Segoe UI",Arial,sans-serif;color:#263445;background:linear-gradient(#102b4d88,#102b4d88),url("https://www.gndec.ac.in/gndec/2023/alumni_home.jpeg") center/cover fixed}
+header{display:flex;align-items:center;gap:18px;padding:14px 5%;color:white;background:linear-gradient(100deg,#123d70,#1769aa,#20c5d8);box-shadow:0 5px 16px #0003;position:sticky;top:0;z-index:5}header img{width:50px;height:50px;object-fit:contain}h1{font-size:clamp(20px,3vw,29px);margin:0}header p{margin:3px 0 0;font-size:13px}
+main{width:min(1100px,94%);margin:24px auto}.actions,.days{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.actions{margin-bottom:16px}button,.link{border:0;border-radius:9px;padding:11px 17px;color:white;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none;background:linear-gradient(135deg,#6741c6,#2878d0)}button:hover,.link:hover{filter:brightness(1.08);transform:translateY(-2px)}.actions .project{background:linear-gradient(120deg,#159b83,#1769aa)}.actions .final{background:linear-gradient(120deg,#f05b47,#b72d79)}.cert{display:flex;justify-content:center;margin:0 0 18px}.link{background:#ed8b35;display:inline-block}.days{padding:14px;border-radius:14px;background:#ffffff2b}.days button.active{background:linear-gradient(135deg,#f05b47,#e18a32)}.card,.special{margin-top:20px;background:#fffffff5;border-radius:16px;padding:clamp(22px,4vw,42px);box-shadow:0 12px 32px #0c234033}.card{max-height:68vh;overflow:auto}.details{display:flex;flex-wrap:wrap;gap:8px 22px;border-bottom:2px solid #d5e7f5;padding-bottom:12px;margin-bottom:20px}.details p{margin:3px 0;font-weight:600}h2{color:#1769aa;text-align:center;text-transform:uppercase;font-size:22px;border-bottom:2px solid #d5e7f5;padding-bottom:10px}.card p,.special p{font-size:16px;line-height:1.85;text-align:justify;white-space:pre-line;color:#344456}.special{display:none;min-height:240px}.special a{display:inline-block;margin:8px;padding:12px 18px;border-radius:8px;background:#1769aa;color:white;text-decoration:none;font-weight:600}footer{margin-top:18px;padding:14px;text-align:center;background:#ffffffe6;font-size:13px}@media(max-width:600px){.card{max-height:none}.days button{flex:1 0 26%}}@media print{body{background:white}header,.actions,.cert,.days,footer{display:none}main{width:100%;margin:0}.card{max-height:none;box-shadow:none}}
+</style></head><body>
+<header><img src="https://gndec.ac.in/ncist2025/res/images/logos/light.png" alt="GNDEC logo"><div><h1>Daily Diary - Trackly</h1><p>MERN Stack Development Training Report</p></div></header>
+<main>
+<div class="actions"><button class="project" onclick="showProject()">Trackly Project</button><button class="final" onclick="showFinal()">Final Report</button></div>
+<div class="cert"><a class="link" href="https://drive.google.com/file/d/1KxcNJV8sQRYud7QQ2UF37jx0hpPk8yNC/view?usp=sharing" target="_blank" rel="noopener">Certificate</a></div>
+<div class="days" id="days"><button type="button" onclick="showDay(1)">Day 1</button>
+<button type="button" onclick="showDay(2)">Day 2</button>
+<button type="button" onclick="showDay(3)">Day 3</button>
+<button type="button" onclick="showDay(4)">Day 4</button>
+<button type="button" onclick="showDay(5)">Day 5</button>
+<button type="button" onclick="showDay(6)">Day 6</button>
+<button type="button" onclick="showDay(7)">Day 7</button>
+<button type="button" onclick="showDay(8)">Day 8</button>
+<button type="button" onclick="showDay(9)">Day 9</button>
+<button type="button" onclick="showDay(10)">Day 10</button>
+<button type="button" onclick="showDay(11)">Day 11</button>
+<button type="button" onclick="showDay(12)">Day 12</button>
+<button type="button" onclick="showDay(13)">Day 13</button>
+<button type="button" onclick="showDay(14)">Day 14</button>
+<button type="button" onclick="showDay(15)">Day 15</button>
+<button type="button" onclick="showDay(16)">Day 16</button>
+<button type="button" onclick="showDay(17)">Day 17</button>
+<button type="button" onclick="showDay(18)">Day 18</button>
+<button type="button" onclick="showDay(19)">Day 19</button></div>
+<section class="card" id="report"><div class="details"><p>Name: Vansh</p><p>Class: CSE E1</p><p>URN: 2302707</p><p>Project: Trackly - Job Application Tracker</p><p>Training: 24 June 2026 - 24 July 2026</p></div><h2>Training Diary</h2><p style="text-align:center">Select a day to view the corresponding Trackly training activity.</p></section>
+<section class="special" id="special"></section>
+</main><footer>Vansh | URN: 2302707 | CSE E1 | Trackly MERN Stack Training Report</footer>
+<script>
+const reports=[{title:"Day 1 - Introduction to Trackly and MERN", text:"The training began with an introduction to full-stack development and the MERN stack: MongoDB, Express.js, React.js and Node.js. We discussed the Trackly Job Application Tracker, its purpose, users and core requirements. The planned workflow included interface development, backend APIs, database integration, testing and documentation."},
+{title:"Day 2 - Development environment setup", text:"We prepared the development environment using Node.js, npm and Visual Studio Code. The project was organised into separate frontend and backend directories. The frontend uses React with Vite, while the server side uses Node.js and Express.js. We reviewed package.json, dependencies and development scripts."},
+{title:"Day 3 - Project structure and Git workflow", text:"We examined the client and server folder structures and discussed the purpose of keeping components, routes, models and configuration separate. The session introduced Git and GitHub for version control, code history and project collaboration. We also reviewed common setup errors such as missing dependencies, incorrect paths and occupied ports."},
+{title:"Day 4 - React fundamentals and components", text:"We studied React, JSX, reusable components, props and component-based interface design. We discussed how common elements such as navigation, forms, dashboard sections and application cards can be built as separate components. Vite's role in the frontend development workflow was also reviewed."},
+{title:"Day 5 - React state, events and forms", text:"The session covered React state and event handling to make the Trackly interface interactive. We discussed controlled form fields for collecting company, job title, application date, status and notes. Form labels, required fields and clear user feedback were considered important for accurate data entry."},
+{title:"Day 6 - Frontend layout and navigation", text:"We focused on arranging the frontend pages and reusable interface elements. The dashboard concept was reviewed, including how users can navigate between application records and related sections. We also discussed CSS, responsive layouts, spacing, typography and consistent styling."},
+{title:"Day 7 - Backend introduction with Node and Express", text:"We studied Node.js as the server-side JavaScript runtime and Express.js for creating HTTP routes and middleware. The backend entry point and server startup process were reviewed. Middleware for JSON parsing, CORS and request logging was discussed, along with separating route logic from server configuration."},
+{title:"Day 8 - REST APIs and route structure", text:"We learned how the frontend communicates with the backend through HTTP APIs. The GET, POST, PUT and DELETE methods and common HTTP status codes were reviewed. Trackly's API groups include /api/auth and /api/applications, with /api/health used as a health-check endpoint."},
+{title:"Day 9 - MongoDB and database concepts", text:"The session introduced MongoDB collections and documents. We considered the information needed for a job application record, including company, role, status, application date and notes, and discussed associating records with users. Database connection configuration and error handling were also reviewed."},
+{title:"Day 10 - Data models and CRUD operations", text:"We studied Create, Read, Update and Delete operations and how backend models and routes support them. In Trackly, these operations correspond to adding an application, viewing saved records, editing details or status, and deleting a record. We also discussed validating request data and handling missing records."},
+{title:"Day 11 - Authentication and user flow", text:"We discussed why authentication is important when an application stores personal job-search information. The Trackly authentication API group was reviewed, along with the general registration and login flow, input validation and protecting user-specific information. We also discussed keeping secrets and environment-specific settings out of committed source code."},
+{title:"Day 12 - Connecting React with backend APIs", text:"We focused on connecting the React interface to the Express backend. We reviewed API base URLs, local development ports and how frontend requests use server responses to update the interface. Common integration problems such as incorrect endpoints, unavailable servers, CORS issues and unexpected response formats were discussed."},
+{title:"Day 13 - Dashboard and application status tracking", text:"We reviewed the main purpose of Trackly: organising job applications and monitoring their progress. We discussed presenting application records in a dashboard and using status categories such as Applied, Interview, Offer and Rejected. Clear labels and readable cards or table rows help users understand their progress."},
+{title:"Day 14 - Search, filtering and usability", text:"The session explored how search and filtering can help users find application records. We discussed filtering by status or other available fields, displaying matching results and providing a useful empty state when no records match. Consistent labels, buttons and status indicators were also reviewed."},
+{title:"Day 15 - Validation and error handling", text:"We discussed validating form values on the frontend and validating request data again on the backend. Common errors include missing fields, invalid input, unavailable records, database connection failures and failed API requests. We reviewed meaningful error messages, status codes and centralised error-handling concepts."},
+{title:"Day 16 - Testing and debugging", text:"We reviewed testing the main Trackly user journeys and checking communication between frontend, backend and database. Browser developer tools, terminal logs and API responses were used as debugging aids. The importance of testing both successful operations and invalid or incomplete input was emphasised."},
+{title:"Day 17 - Responsive design and interface review", text:"We reviewed the interface at different screen sizes and discussed responsive design for desktop, tablet and mobile. Layout, spacing, readable text, navigation and form usability were considered. Reusing components and styling rules helps maintain consistency across the application."},
+{title:"Day 18 - Integration review and documentation", text:"We reviewed the frontend, backend routes, database models and API communication as parts of one application. Important endpoints, local run configuration and environment variables were revisited. We also outlined the project documentation: problem statement, objectives, technology stack, architecture, features, implementation and limitations."},
+{title:"Day 19 - Final review and training summary", text:"The final session consolidated the Trackly project work. We reviewed the role of React, Express, Node.js and MongoDB, along with the overall job-application workflow. The training strengthened practical understanding of full-stack development, API integration, debugging, testing, code organisation and technical documentation."}];
+function showDay(n){const r=reports[n-1];document.getElementById('special').style.display='none';const card=document.getElementById('report');card.style.display='block';card.innerHTML=`<div class="details"><p>Name: Vansh </p><p>Class: CSE E1</p><p>URN: 2302707</p><p>Project: Trackly - Job Application Tracker</p><p>Training: 24 June 2026 - 24 July 2026</p></div><h2>${r.title}</h2><p>${r.text}</p>`;document.querySelectorAll('.days button').forEach((b,i)=>b.classList.toggle('active',i===n-1));card.scrollTop=0}
+function showSpecial(title,desc,url,label){document.getElementById('report').style.display='none';document.querySelectorAll('.days button').forEach(b=>b.classList.remove('active'));const s=document.getElementById('special');s.style.display='block';s.innerHTML=`<h2>${title}</h2><p>${desc}</p><div style="text-align:center"><a href="${url}" target="_blank" rel="noopener">${label}</a></div>`}
+function showProject() {
+    showSpecial(
+        'Trackly - Job Application Tracker',
+        'Trackly is a MERN-stack application designed to help users organise and monitor job applications. The frontend uses React with Vite, and the backend uses Node.js and Express.js with MongoDB for data storage. The backend API groups include /api/auth and /api/applications, with /api/health as a health-check endpoint.',
+        'http://localhost:5173',
+        'Open Trackly Project'
+    );
+}
+function showFinal() {
+    showSpecial(
+        'Final Training Report',
+        'Open the consolidated Trackly MERN Stack training report using the link below.',
+        'https://drive.google.com/file/d/1F6hjCGJoQRDSvFaCrnV5-Nz69bpsTPJO/view?usp=sharing',
+        'View Final Report'
+    );
+}
+</script></body></html>
